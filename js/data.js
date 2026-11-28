@@ -7,14 +7,14 @@
    "en" (Inggris). Jika "en" tidak diisi, teks "id" dipakai sebagai cadangan.
    ===================================================================== */
 window.SITE = {
-  nama: "Nama Perusahaan",
+  nama: "PT. Simpel Global Persada",
   judul: { id: "Solusi Teknologi dan Elektronika", en: "Technology and Electronics Solutions" },
   deskripsi: {
     id: "Perusahaan perdagangan dan solusi teknologi: perangkat IoT, otomasi industri, modul elektronika, dan produk ajar.",
     en: "A trading and technology solutions company: IoT devices, industrial automation, electronic modules, and teaching kits."
   },
 
-  email: "info@namaperusahaan.co.id",
+  email: "simpelglobalpersada@gmail.com",
   telepon: "+62 8xx-xxxx-xxxx",
   jam: { id: "Senin sampai Jumat, 08.00 sampai 17.00 WIB", en: "Monday to Friday, 08.00 to 17.00 (WIB / GMT+7)" },
   alamat: "Perumahan Citra Gading Blok A1 No.10, Jumputrejo, Sukodono, Sidoarjo, Jawa timur, Indonesia 61258",
